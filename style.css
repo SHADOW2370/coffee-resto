@@ -1,0 +1,202 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+nav{
+  background: #000;
+  color: aliceblue;
+  display: flex;
+  padding-left: 15px;
+  padding-top: 20px;
+  height: 75px;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+nav p{
+  padding-right: 300px;
+  font-weight: 900;
+  font-size:20px;
+}
+ul{
+  display: flex;
+  list-style: none;
+}
+li {
+  margin-right: 40px;
+  text-decoration: none;
+  color: aliceblue;
+}
+li a{
+  text-decoration: none;
+  color: aliceblue; 
+}
+li:active{
+  padding: 5px;
+  text-align: center;
+  background-color: aliceblue;
+  color: #000;
+  height: 30px;
+  width: 80px;
+  border-radius: 5px;
+}
+li a:hover{
+  color:#c45413;
+}
+span{
+  color:#c45413;
+}
+main{
+  position: absolute;
+  z-index: 100;
+  top: -500px;
+}
+#Homesection .first{
+  width: 100%;
+  height: 1200px;
+  background: url("coffe/coffee3.png");
+  background-repeat:no-repeat ;
+  background-attachment: scroll;
+  background-size: 100%;
+}
+
+.homeblock{
+  position:absolute;
+  top: 750px;
+  right: 110px;
+  width: 700px;
+  height: 300px;
+  background-color: rgba(9, 9, 9, 0.2);
+  border-radius: 15px;
+  box-shadow: 2px 5px 10px #000;
+  color: aliceblue;
+  text-align: left;
+  padding-top: 20px;
+  padding-left: 20px;
+}
+.second{
+  height: 400px;
+  background: #09090afc;
+}
+.homeblock h1{
+  font-size: 50px;
+}
+.homeblock p{
+  padding-top: 10px;
+}
+.homeblock  button{
+  border: none;
+  height: 40px;
+  width:130px;
+  border-radius: 5px;
+  margin-top: 30px;
+  margin-left: 250px;
+}
+#aboutsection{
+  height: 700px;
+  background-color: #000000f7;
+  color: aliceblue;
+}
+#aboutsection h1{
+  text-align: center;
+  padding-top: 120px;
+  color: #c45413;
+}
+.aboutblock{
+  background-color:rgba(244, 240, 240, 0.088);
+  box-shadow: 5px 5px 1px #000;
+  border-radius: 15px;
+  display: flex;
+  height: 400px;
+  width: 1300px;
+  margin-left: 40px;
+  margin-top: 50px;
+}
+.aboutblock img{
+  width: 50%;
+}
+.aboutblock .abouttext{
+  width: 50%;
+  height: 100%;
+  padding-top: 50px;
+}
+.aboutblock .abouttext h2{
+  text-align: center;
+}
+.aboutblock .abouttext p{
+  padding-top: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  text-align: left;
+}
+#Menusection{
+  background: url("coffe/1762609733131.jpg") no-repeat;
+  background-size:cover;
+  height: 700px;
+}
+#Menusection h1{
+  color: #c45413;
+  text-align: center;
+  padding: 100px;
+  font-size: 75px;
+}
+#Menusection .menublock{
+  position: relative;
+  top: -105px;
+  display: flex;
+  height: 800px;
+  width: 1350px;
+}
+#Menusection .menugroup{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+ background-color: rgba(9, 9, 9, 0.476);
+ margin-left:50px;
+ height: 450px;
+ width: 100%;
+ padding-left: 100px;
+ padding-top:75px ;
+ border-radius: 15px;
+ overflow: scroll;
+}
+.element{
+  background:rgba(176, 170, 170, 0.173);
+  border-radius: 15px;
+  text-align: center;
+  width: 300px;
+  height: 350px;
+  margin-bottom: 50px;
+}
+.element button{
+  margin-top: 15px;
+  height: 40px;
+  width: 100px;
+  border-radius: 15px;
+}
+.element :hover{
+  scale: 1.1;
+}
+.element p{
+  margin-top: 15px;
+  color: #c45413;
+  font-weight: 500;
+}
+.element button:hover{
+  background-color: #c45413;
+  color: aliceblue;
+}
+.element span{
+  color: aliceblue;
+}
+.element img{
+  margin: 20px;
+  margin-bottom: 10px;
+  border-radius: 15px;
+  height: 200px;
+  width: 250px;
+}
+#productsection{
+  height: 700px;
+}
